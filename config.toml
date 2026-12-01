@@ -1,0 +1,33 @@
+# Settings for ISO/IMG to MKV.
+# Lines starting with # are comments and are ignored.
+# Write paths in single quotes ' ' - then you don't need to double the \
+
+# Folders to go through when you double-click start.bat.
+# If you drag a folder onto start.bat, that folder is used instead.
+# Example: roots = ['\\NAS\Media\Movies', 'D:\Movies']
+roots = []
+
+# Path to makemkvcon64.exe. Empty = find it automatically in Program Files.
+# Example: makemkvcon = 'C:\Program Files (x86)\MakeMKV\makemkvcon64.exe'
+makemkvcon = ''
+
+# Which file types count as DVD images.
+file_types = ['.iso', '.img']
+
+# Titles shorter than this (minutes) are skipped: menus, trailers, ads.
+min_length_minutes = 10
+
+# If the longest title is shorter than this (minutes), the disc is treated as a series
+# and all titles are kept. Otherwise it is treated as a movie and only the longest title is kept.
+series_if_longest_under_minutes = 45
+
+# Words in the folder or file name that mean it's a series (all titles are kept).
+# Written as regular expressions: \b = word boundary, \d = digit.
+series_words = ['\bS\d{1,2}', 'Season', 'Sesong', '\bVol(ume|ym)?\b', '\bEpisode']
+
+# true  = delete the .iso/.img when the MKV files were made without errors
+# false = keep them
+delete_original = true
+
+# Folders that are skipped.
+exclude_dirs = ['#recycle', '#snapshot', '@eaDir', '@Recycle', '@Recently-Snapshot', '$RECYCLE.BIN', 'System Volume Information']
